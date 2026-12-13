@@ -2,7 +2,7 @@
 
 # InboxIt
 
-Email infrastructure for developers and AI agents. Send, receive, and test email in the workflows you build.
+Business email on your own domain, email infrastructure for developers, and inboxes for AI agents. Send, receive, and test email in the workflows you build.
 
 | Product | Start here |
 | --- | --- |
@@ -11,4 +11,4 @@ Email infrastructure for developers and AI agents. Send, receive, and test email
 
 Star the project you use and follow [OneDigit Group](https://github.com/OneDigit-Group) for updates. Use **Watch** for repository notifications.
 
-[InboxIt](https://inboxit.wtf/) · [Developer docs](https://inboxit.wtf/resources/docs/)
+[InboxIt](https://inboxit.wtf/) · [InboxIt Work](https://inboxit.wtf/work/) · [InboxIt DevOps](https://inboxit.wtf/devops/) · [InboxIt Agents](https://inboxit.wtf/agents/) · [Developer docs](https://docs.inboxit.wtf/resources/docs/)
